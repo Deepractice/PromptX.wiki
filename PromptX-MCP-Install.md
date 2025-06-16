@@ -4,12 +4,12 @@
 
 ### 本地模式（推荐）
 ```bash
-npx -f -y dpml-prompt@snapshot mcp-server
+npx -f -y dpml-prompt@beta mcp-server
 ```
 
 ### HTTP 模式（远程访问）
 ```bash
-npx -f -y dpml-prompt@snapshot mcp-server --transport http --port 3000
+npx -f -y dpml-prompt@beta mcp-server --transport http --port 3000
 ```
 
 检查服务器状态：
@@ -30,7 +30,7 @@ curl http://localhost:3000/health
   "mcpServers": {
     "promptx": {
       "command": "npx",
-      "args": ["-f", "-y", "dpml-prompt@snapshot", "mcp-server"]
+      "args": ["-f", "-y", "dpml-prompt@beta", "mcp-server"]
     }
   }
 }
@@ -46,7 +46,7 @@ curl http://localhost:3000/health
   "servers": {
     "promptx": {
       "command": "npx",
-      "args": ["-f", "-y", "dpml-prompt@snapshot", "mcp-server"]
+      "args": ["-f", "-y", "dpml-prompt@bata", "mcp-server"]
     }
   }
 }
@@ -72,7 +72,7 @@ curl http://localhost:3000/health
   "mcpServers": {
     "promptx": {
       "command": "npx",
-      "args": ["-f", "-y", "dpml-prompt@snapshot", "mcp-server"]
+      "args": ["-f", "-y", "dpml-prompt@bata", "mcp-server"]
     }
   }
 }
@@ -101,7 +101,7 @@ mcpServers:
     args:
       - -f
       - -y
-      - dpml-prompt@snapshot
+      - dpml-prompt@bata
       - mcp-server
 ```
 
@@ -132,7 +132,7 @@ mcpServers:
 **客户端连接失败：**
 - 检查配置文件 JSON/YAML 语法
 - 重启客户端应用
-- 确认 npx 可以运行：`npx -f -y dpml-prompt@snapshot --help`
+- 确认 npx 可以运行：`npx -f -y dpml-prompt@bata --help`
 
 **HTTP 模式报错：**
 - 确认服务器正在运行
